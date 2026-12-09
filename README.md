@@ -57,6 +57,10 @@ Step 7: Save Your Work
 
 ## Output:
  
+<img width="1359" height="762" alt="image" src="https://github.com/user-attachments/assets/842e238d-f60e-4a9f-9516-1ff6df3ebab5" />
+
+<img width="1241" height="751" alt="image" src="https://github.com/user-attachments/assets/7884778e-1531-4e2c-a912-db61c0d1de07" />
+![Uploading image.png…]()
 
 
 ## Result
